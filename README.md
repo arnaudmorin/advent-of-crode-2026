@@ -48,7 +48,7 @@ Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thi
 | [1](day-01/) | uptime-tree | ASCII Christmas tree: one bauble per minute of uptime, lights blink with the load average. `ssh santa@ip` |
 | [2](day-02/) | dmesg-karaoke | Sing along with your kernel: `dmesg`/`journalctl` lines karaoke-style with a bouncing ball. `ssh santa@ip` |
 | [3](day-03/) | sl-but-pods | Typo `kubectl` and a train of pods crosses your screen. `ssh santa@ip` |
-| [4](day-04/) | _TBD_ | |
+| [4](day-04/) | fortune-ops | French on-call fortunes told by a grumpy SRE penguin. `ssh santa@ip` |
 | [5](day-05/) | _TBD_ | |
 | [6](day-06/) | _TBD_ | |
 | [7](day-07/) | _TBD_ | |

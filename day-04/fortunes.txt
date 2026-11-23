@@ -1,0 +1,55 @@
+C'est le DNS.
+Ce n'est pas le DNS. Ça ne peut pas être le DNS. C'était le DNS.
+Ça marchait sur ma machine.
+On a mis en prod un vendredi à 17h.
+Personne n'a touché à rien.
+C'est un problème de cache.
+Tu as essayé de redémarrer ?
+Le certificat a expiré cette nuit. Comme l'année dernière. Et celle d'avant.
+C'est temporaire. (Depuis 2014.)
+La sauvegarde ? Quelle sauvegarde ?
+Le stagiaire a fait un rm -rf, mais on ne dit pas qui.
+La doc est à jour. Elle date de la v1.
+Ça doit être le réseau.
+On a un ticket ouvert chez le fournisseur.
+Il n'y a rien de plus permanent qu'une solution temporaire.
+Le monitoring était vert. Le monitoring est toujours vert.
+J'ai juste changé une virgule dans le YAML.
+Ça passe en préprod. La préprod, c'est mon laptop.
+Le disque était plein. De logs. De logs qui disaient que le disque était plein.
+C'est un bug connu, on attend la prochaine version.
+On a scalé à zéro par erreur. Ça coûte moins cher, cela dit.
+Le cron tourne à minuit. En UTC. Ou pas.
+Le load balancer balançait, mais pas la charge.
+L'incident est clos : le client ne répond plus.
+On a désactivé le firewall pour tester. Il y a trois ans.
+Le mot de passe root, c'est le nom du chat. Le chat est mort.
+Kubernetes, c'est simple : il suffit d'un YAML de 4000 lignes.
+La migration est terminée à 99 %. Depuis six mois.
+Le serveur s'appelait « temporaire ». Il a eu dix ans hier.
+Les logs ? On les a rotés. Tous. Avant de les lire.
+La prod est tombée, mais la page de statut dit « Tout va bien ».
+Si ça compile, on livre.
+On a mis un sleep 30, ça a réglé le problème.
+Le post-mortem est prêt : « Erreur humaine ». Fin.
+Qui a mis le NTP en commentaire ?
+C'était un test de résilience. Si, si.
+OpenStack, c'est facile : il suffit de 42 services qui se parlent tous en même temps.
+Le quota était atteint. Le quota est toujours atteint.
+L'astreinte, c'est comme Noël : ça arrive toujours au mauvais moment.
+J'ai pushé sur master, mais c'était urgent.
+Le chmod 777 était provisoire.
+La clé SSH est dans un repo public, mais personne ne lit les repos publics.
+Tant que le pager ne sonne pas, tout va bien. Le pager n'a plus de piles.
+On a fait un git blame. C'était moi.
+Rien n'est cassé, c'est juste un comportement non documenté.
+On a un plan de reprise d'activité. Il est sur le serveur qui a brûlé.
+C'est la faute de la mise à jour automatique.
+C'est un problème de MTU. C'est toujours un problème de MTU.
+Le ticket est en « Résolu ». Le problème, lui, n'est pas au courant.
+Ne jamais faire confiance à un serveur qui a plus de 900 jours d'uptime.
+Le SLA est de 99,9 %. Le 0,1 %, c'est maintenant.
+Ce n'est pas un bug, c'est une feature non désirée.
+On a perdu la base. Mais on a gardé le schéma, c'est déjà ça.
+Pourquoi le serveur de prod s'appelle-t-il « test-arnaud » ?
+Le café est en panne. Incident de sévérité 1.
