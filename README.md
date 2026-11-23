@@ -19,6 +19,7 @@ No elegant puzzle solutions here: just small, fun apps hacked together in a day.
 Each day lives in its own folder:
 
 ```
+day-00/   → the calendar itself, to open the doors
 day-01/   → December 1st
 day-02/   → December 2nd
 ...
@@ -26,6 +27,18 @@ day-24/   → December 24th 🎅
 ```
 
 Each folder contains its app's source code and a `README.md` describing what it does and how to run it if it's not so crade.
+
+## Running the apps
+
+Each day is its own Go module, mostly pure standard library and Linux only.
+
+```sh
+cd day-01 && go run .
+```
+
+`./build.sh` builds every day as a static linux/amd64 binary into `dist/day-XX`. That's what the `userdata.sh` scripts download from `https://www.arnaudmorin.fr/d/day-XX`.
+
+Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thing the server does: `ssh root@<ip>` always works, to debug.
 
 ## Calendar
 

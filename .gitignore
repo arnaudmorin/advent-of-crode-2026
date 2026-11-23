@@ -1,0 +1,4 @@
+dist/
+# binaries built inside a day folder (cd day-01 && go build)
+/day-*/day-*
+/day-14/medor
