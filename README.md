@@ -50,7 +50,7 @@ Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thi
 | [3](day-03/) | sl-but-pods | Typo `kubectl` and a train of pods crosses your screen. `ssh santa@ip` |
 | [4](day-04/) | fortune-ops | French on-call fortunes told by a grumpy SRE penguin. `ssh santa@ip` |
 | [5](day-05/) | rm-rf-roulette | Russian roulette with `rm -rf` in a throwaway fake prod. `ssh santa@ip` |
-| [6](day-06/) | _TBD_ | |
+| [6](day-06/) | ping-pong | Pong where the ball speed is the real ICMP RTT to a host. `ssh santa@ip` |
 | [7](day-07/) | _TBD_ | |
 | [8](day-08/) | _TBD_ | |
 | [9](day-09/) | _TBD_ | |
