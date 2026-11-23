@@ -58,7 +58,7 @@ Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thi
 | [11](day-11/) | costard | OpenStack in a suit, served by a very formal maître d'hôtel. |
 | [12](day-12/) | boot-au-pif | Boots a random server: random region, flavor, image and name. |
 | [13](day-13/) | merry-keys | Every key you type plays the next note of *We Wish You a Merry Christmas*. |
-| [14](day-14/) | _TBD_ | |
+| [14](day-14/) | medor | A small dog walks through your terminal and poops from time to time. `ssh santa@ip` |
 | [15](day-15/) | _TBD_ | |
 | [16](day-16/) | _TBD_ | |
 | [17](day-17/) | _TBD_ | |
