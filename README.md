@@ -64,7 +64,7 @@ Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thi
 | [17](day-17/) | cadeau | Every folder hides a gift: `ls` shows it, `cat` opens it. `ssh santa@ip` |
 | [18](day-18/) | pocket-fireworks | `ssh sparks@ip`: fireworks, and your message in sparks for everyone connected. |
 | [19](day-19/) | ssh-guestbook | `ssh guestbook@ip`: leave a message, watch them all in sparks. |
-| [20](day-20/) | _TBD_ | |
+| [20](day-20/) | matrix-logs | Matrix digital-rain log viewer. `ssh santa@ip` |
 | [21](day-21/) | _TBD_ | |
 | [22](day-22/) | _TBD_ | |
 | [23](day-23/) | _TBD_ | |
