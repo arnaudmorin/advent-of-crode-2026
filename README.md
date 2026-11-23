@@ -65,7 +65,7 @@ Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thi
 | [18](day-18/) | pocket-fireworks | `ssh sparks@ip`: fireworks, and your message in sparks for everyone connected. |
 | [19](day-19/) | ssh-guestbook | `ssh guestbook@ip`: leave a message, watch them all in sparks. |
 | [20](day-20/) | matrix-logs | Matrix digital-rain log viewer. `ssh santa@ip` |
-| [21](day-21/) | _TBD_ | |
+| [21](day-21/) | roue-de-secours | An incident? Spin the bicycle wheel, it picks the solution. `ssh roue@ip` |
 | [22](day-22/) | _TBD_ | |
 | [23](day-23/) | _TBD_ | |
 | [24](day-24/) | _TBD_ | |
