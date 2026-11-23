@@ -1,0 +1,30 @@
+Noël, c'est quand le cœur passe en haute disponibilité.
+Que la magie de Noël illumine ta maison comme les LED d'un datacenter.
+Le plus beau des cadeaux : une astreinte sans un seul incident.
+Il y a des étoiles dans le ciel, et une dans tes yeux quand la prod est verte.
+À Noël, même les serveurs méritent un peu de repos.
+Que ton année soit douce comme un chocolat chaud et stable comme une Debian.
+Le Père Noël ne fait jamais de mise en prod le 24 décembre. Sois sage, fais comme lui.
+Noël n'est pas une date, c'est un état d'esprit.
+Les plus belles lumières de Noël sont celles qu'on allume chez les autres.
+Que la neige recouvre tes soucis et que les guirlandes éclairent tes journées.
+Un sourire, c'est le cadeau qui ne coûte rien et qui vaut tout.
+Joyeux Noël ! Que tes tickets se ferment tout seuls.
+La magie de Noël, c'est de croire encore un peu aux miracles.
+Que ta hotte soit pleine et ton disque jamais plein.
+Le vrai cadeau de Noël, c'est le temps passé avec ceux qu'on aime.
+Il paraît que les rennes font du ping vers le pôle Nord. Latence : magique.
+Que ce Noël t'apporte la paix, la joie, et zéro alerte à 3h du matin.
+Les bougies qui brillent dans la nuit sont les promesses de jours meilleurs.
+Sous le sapin, il y a parfois un cadeau. Dans le cœur, il y en a toujours un.
+Que l'esprit de Noël vive en toi toute l'année, même en production.
+Un flocon ne fait pas l'hiver, mais il fait toujours sourire.
+Ce soir, le Père Noël passe par la cheminée. Pas par SSH, promis.
+Les étoiles de Noël brillent pour tous ceux qui prennent le temps de lever les yeux.
+Que ton café soit chaud, tes pipelines verts et ton Noël merveilleux.
+Noël, c'est l'art de transformer les petits riens en grands bonheurs.
+Les lutins ont tout compilé cette nuit. Aucun warning. C'est un miracle de Noël.
+Que la lumière de Noël éclaire chacun de tes pas.
+Le bonheur, c'est simple comme un « ls » qui trouve un cadeau.
+Joyeux Noël, et que l'année qui vient soit pleine de belles surprises.
+Ho ho ho ! Le Père Noël te souhaite une nuit douce et des serveurs sages.
