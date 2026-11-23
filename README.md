@@ -60,7 +60,7 @@ Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thi
 | [13](day-13/) | merry-keys | Every key you type plays the next note of *We Wish You a Merry Christmas*. |
 | [14](day-14/) | medor | A small dog walks through your terminal and poops from time to time. `ssh santa@ip` |
 | [15](day-15/) | log-snake | Snake that eats ERROR lines tailed live from your logs. `ssh santa@ip` |
-| [16](day-16/) | _TBD_ | |
+| [16](day-16/) | hohoho | Every "o" of your terminal becomes une boule de Noël, for everybody on the server. `ssh santa@ip` |
 | [17](day-17/) | _TBD_ | |
 | [18](day-18/) | _TBD_ | |
 | [19](day-19/) | _TBD_ | |
