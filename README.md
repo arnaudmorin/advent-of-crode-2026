@@ -53,7 +53,7 @@ Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thi
 | [6](day-06/) | ping-pong | Pong where the ball speed is the real ICMP RTT to a host. `ssh santa@ip` |
 | [7](day-07/) | nova-aquarium | Your OpenStack servers from every region swim as fish. |
 | [8](day-08/) | snowfall | `ssh snow@ip`: snow piling up, shared by every connected session. |
-| [9](day-09/) | _TBD_ | |
+| [9](day-09/) | llehs | A mirrored shell: everything reads right to left. `ssh santa@ip` |
 | [10](day-10/) | _TBD_ | |
 | [11](day-11/) | _TBD_ | |
 | [12](day-12/) | _TBD_ | |
