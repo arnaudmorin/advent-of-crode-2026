@@ -62,7 +62,7 @@ Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thi
 | [15](day-15/) | log-snake | Snake that eats ERROR lines tailed live from your logs. `ssh santa@ip` |
 | [16](day-16/) | hohoho | Every "o" of your terminal becomes une boule de Noël, for everybody on the server. `ssh santa@ip` |
 | [17](day-17/) | cadeau | Every folder hides a gift: `ls` shows it, `cat` opens it. `ssh santa@ip` |
-| [18](day-18/) | _TBD_ | |
+| [18](day-18/) | pocket-fireworks | `ssh sparks@ip`: fireworks, and your message in sparks for everyone connected. |
 | [19](day-19/) | _TBD_ | |
 | [20](day-20/) | _TBD_ | |
 | [21](day-21/) | _TBD_ | |
