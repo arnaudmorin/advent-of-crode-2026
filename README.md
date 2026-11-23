@@ -55,7 +55,7 @@ Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thi
 | [8](day-08/) | snowfall | `ssh snow@ip`: snow piling up, shared by every connected session. |
 | [9](day-09/) | llehs | A mirrored shell: everything reads right to left. `ssh santa@ip` |
 | [10](day-10/) | ssh-chess | Chess over ssh, for two, with the mouse. `ssh white@ip` and `ssh black@ip` |
-| [11](day-11/) | _TBD_ | |
+| [11](day-11/) | costard | OpenStack in a suit, served by a very formal maître d'hôtel. |
 | [12](day-12/) | _TBD_ | |
 | [13](day-13/) | _TBD_ | |
 | [14](day-14/) | _TBD_ | |
