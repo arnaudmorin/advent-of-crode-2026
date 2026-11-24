@@ -57,7 +57,7 @@ Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thi
 | [10](day-10/) | ssh-chess | Chess over ssh, for two, with the mouse. `ssh white@ip` and `ssh black@ip` |
 | [11](day-11/) | costard | OpenStack in a suit, served by a very formal maître d'hôtel. |
 | [12](day-12/) | boot-au-pif | Boots a random server: random region, flavor, image and name. |
-| [13](day-13/) | _TBD_ | |
+| [13](day-13/) | merry-keys | Every key you type plays the next note of *We Wish You a Merry Christmas*. |
 | [14](day-14/) | _TBD_ | |
 | [15](day-15/) | _TBD_ | |
 | [16](day-16/) | _TBD_ | |
