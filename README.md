@@ -44,6 +44,7 @@ Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thi
 
 | Day | App | Description |
 |----:|-----|-------------|
+| [0](day-00/) | ssh-advent | The advent calendar: click a gift, its card tells the day and how to try it. And one machine serving every day, `ssh <app>@advent.opensteak.fr`. `ssh advent@ip` |
 | [1](day-01/) | _TBD_ | |
 | [2](day-02/) | _TBD_ | |
 | [3](day-03/) | _TBD_ | |
