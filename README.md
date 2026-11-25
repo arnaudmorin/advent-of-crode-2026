@@ -66,6 +66,6 @@ Every `boot.sh` also gives [`root.pub`](root.pub) to root, as the very first thi
 | [19](day-19/) | ssh-guestbook | `ssh guestbook@ip`: leave a message, watch them all in sparks. |
 | [20](day-20/) | matrix-logs | Matrix digital-rain log viewer. `ssh santa@ip` |
 | [21](day-21/) | roue-de-secours | An incident? Spin the bicycle wheel, it picks the solution. `ssh roue@ip` |
-| [22](day-22/) | _TBD_ | |
+| [22](day-22/) | traineau-route | traceroute, by sleigh: hop by hop over the roofs of the routers, an ocean for a big jump in latency, a snowstorm for a router that doesn't answer. `ssh traineau@ip` |
 | [23](day-23/) | _TBD_ | |
 | [24](day-24/) | _TBD_ | |
